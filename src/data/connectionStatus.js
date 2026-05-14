@@ -1,0 +1,36 @@
+export const seedRows = [
+  [true, "Staging, QA", "EJBCA", "Seed: Test Connection 1", "https://example.test/conn/1", "Unhealthy", "Ingress", "Every 5 minutes"],
+  [true, "Dev", "EJBCA", "Seed: Test Connection 2", "https://example.test/conn/2", "Healthy", "Ingress", "Every 15 minutes"],
+  [true, "Production", "DigiCert", "Seed: Test Connection 3", "https://example.test/conn/3", "Unhealthy", "Ingress", "Every 5 minutes"],
+  [true, "Staging, QA", "Splunk", "Seed: Test Connection 4", "https://example.test/conn/4", "PendingApproval", "Egress", "Every 5 minutes"],
+  [true, "Dev", "HashiCorp", "Seed: Test Connection 5", "https://example.test/conn/5", "Unknown", "Ingress", "Every 5 minutes"],
+  [true, "Production", "HashiCorp", "Seed: Test Connection 6", "https://example.test/conn/6", "Healthy", "Ingress", "Every 5 minutes"],
+  [true, "Staging, QA", "Intune", "Seed: Test Connection 7", "https://example.test/conn/7", "Warning", "Ingress", "Every 5 minutes"],
+  [true, "Dev", "Microsoft Cloud PKI", "Seed: Test Connection 8", "https://example.test/conn/8", "Unhealthy", "Ingress", "Every 5 minutes"],
+  [true, "Production", "EJBCA", "Seed: Test Connection 9", "https://example.test/conn/9", "Unhealthy", "Ingress", "Every 5 minutes"],
+  [false, "Staging, QA", "EJBCA", "Seed: Test Connection 10", "https://example.test/conn/10", "Unknown", "Ingress", "Every 5 minutes"],
+  [true, "Dev", "DigiCert", "Seed: Test Connection 11", "https://example.test/conn/11", "Healthy", "Ingress", "Every 5 minutes"],
+  [true, "Production", "Splunk", "Seed: Test Connection 12", "https://example.test/conn/12", "Warning", "Egress", "Every 5 minutes"],
+  [true, "Staging, QA", "HashiCorp", "Seed: Test Connection 13", "https://example.test/conn/13", "Unhealthy", "Ingress", "Every 5 minutes"],
+  [true, "Dev", "HashiCorp", "Seed: Test Connection 14", "https://example.test/conn/14", "PendingApproval", "Ingress", "Every 5 minutes"],
+  [true, "Production", "Intune", "Seed: Test Connection 15", "https://example.test/conn/15", "Unknown", "Ingress", "Every 5 minutes"],
+  [true, "Staging, QA", "Microsoft Cloud PKI", "Seed: Test Connection 16", "https://example.test/conn/16", "Healthy", "Ingress", "Every 5 minutes"],
+].map((row, index) => ({
+  id: index + 1,
+  enabled: row[0],
+  environment: row[1],
+  provider: row[2],
+  alias: row[3],
+  location: row[4],
+  status: row[5],
+  direction: row[6],
+  refresh: row[7],
+}));
+
+export const statusStyles = {
+  Healthy: "border-emerald-300/50 bg-emerald-700/55 text-emerald-50",
+  Unhealthy: "border-rose-300/50 bg-rose-700/60 text-rose-50",
+  Warning: "border-yellow-200/60 bg-yellow-700/70 text-yellow-50",
+  PendingApproval: "border-cyan-200/60 bg-cyan-700/70 text-cyan-50",
+  Unknown: "border-slate-500 bg-[#0c192b] text-white",
+};

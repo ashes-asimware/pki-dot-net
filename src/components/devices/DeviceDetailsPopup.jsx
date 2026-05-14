@@ -1,0 +1,35 @@
+import { deviceDetailFields } from "../../data/devices";
+
+export const DEVICE_DETAILS_POPUP_SIZE = {
+  width: 420,
+  height: 344,
+};
+
+export default function DeviceDetailsPopup({ row, position }) {
+  return (
+    <div
+      className="fixed z-50 max-h-[calc(100vh-1rem)] w-[420px] max-w-[calc(100vw-1rem)] overflow-auto rounded-md border border-[#50617f] bg-[#18263b] p-3 text-sm shadow-2xl"
+      style={{
+        left: position.left,
+        top: position.top,
+      }}
+    >
+      <div className="mb-2 border-b border-[#4f6283] pb-2 font-bold text-white">
+        Device Details
+      </div>
+
+      <div className="space-y-2">
+        {deviceDetailFields.map((field) => (
+          <div key={field.key} className="grid grid-cols-[152px_1fr] gap-3">
+            <span className="font-semibold text-slate-300">
+              {field.label}
+            </span>
+            <span className="break-words font-medium text-white">
+              {row[field.key]}
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}

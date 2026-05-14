@@ -1,0 +1,75 @@
+export const certificateRows = [
+  {
+    id: "device-cert-001",
+    subjectName: "CN=ASH-LAPTOP-01, OU=Managed Devices",
+    deviceName: "ASH-LAPTOP-01",
+    status: "issued",
+    validFrom: "2/9/2024",
+    validTo: "2/9/2027",
+    revoked: "No",
+  },
+  {
+    id: "device-cert-002",
+    subjectName: "CN=FIELD-TABLET-07, OU=Managed Devices",
+    deviceName: "FIELD-TABLET-07",
+    status: "issued",
+    validFrom: "2/16/2024",
+    validTo: "2/17/2027",
+    revoked: "No",
+  },
+  {
+    id: "device-cert-003",
+    subjectName: "CN=PKI-MOBILE-14, OU=Managed Devices",
+    deviceName: "PKI-MOBILE-14",
+    status: "expired",
+    validFrom: "1/2/2025",
+    validTo: "2/2/2026",
+    revoked: "No",
+  },
+  {
+    id: "device-cert-004",
+    subjectName: "CN=OPS-WORKSTATION-22, OU=Managed Devices",
+    deviceName: "OPS-WORKSTATION-22",
+    status: "expired",
+    validFrom: "1/2/2025",
+    validTo: "2/2/2026",
+    revoked: "No",
+  },
+  {
+    id: "device-cert-005",
+    subjectName: "CN=LAB-KIOSK-03, OU=Managed Devices",
+    deviceName: "LAB-KIOSK-03",
+    status: "revoked",
+    validFrom: "1/9/2025",
+    validTo: "2/9/2026",
+    revoked: "Yes",
+  },
+  {
+    id: "device-cert-006",
+    subjectName: "CN=EXEC-PHONE-02, OU=Managed Devices",
+    deviceName: "EXEC-PHONE-02",
+    status: "expiring",
+    validFrom: "4/9/2025",
+    validTo: "5/10/2026",
+    revoked: "No",
+  },
+];
+
+export const certificateColumns = [
+  { key: "subjectName", label: ["Subject Name"] },
+  { key: "deviceName", label: ["Device Name"] },
+  { key: "status", label: ["Status"] },
+  { key: "validFrom", label: ["Valid From"] },
+  { key: "validTo", label: ["Valid To"] },
+  { key: "revoked", label: ["Revoked"] },
+  { key: "details", label: [] },
+];
+
+export const certificateDetailFields = [
+  { label: "Subject Name", key: "subjectName" },
+  { label: "Device Name", key: "deviceName" },
+  { label: "Status", key: "status" },
+  { label: "Valid From", key: "validFrom" },
+  { label: "Valid To", key: "validTo" },
+  { label: "Revoked", key: "revoked" },
+];
