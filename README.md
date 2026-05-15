@@ -1,4 +1,4 @@
-# Connection Status Mock UI
+# Modern React Mock UI
 
 ## Run locally
 
